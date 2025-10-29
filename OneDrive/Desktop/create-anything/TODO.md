@@ -1,0 +1,4 @@
+- [ ] Navigate to the web app directory (_/apps/web/)
+- [ ] Install dependencies using npm install
+- [ ] Start the development server using npm run dev
+- [ ] Launch browser to view the running application
